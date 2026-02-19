@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Usuarios - Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2 id="bienvenida">Cargando...</h2>
+        <button class="btn-logout" onclick="cerrarSesion()">Cerrar Sesión</button>
+    </nav>
+
+    <div class="main-container dashboard">
+        <div class="card form-card">
+            <h3>Registro de Usuarios</h3>
+            <input type="hidden" id="userId">
+            
+            <div class="input-group">
+                <label>Nombre de Usuario</label>
+                <input type="text" id="usuario" placeholder="Nombre de usuario">
+            </div>
+
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="Nueva contraseña">
+            </div>
+
+            <button id="guardarBtn" class="btn-primary">Guardar Usuario</button>
+        </div>
+
+        <div class="card table-card">
+            <h3>Usuarios Registrados</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Usuario</th>
+                            <th class="actions-header">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaUsuarios">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>
